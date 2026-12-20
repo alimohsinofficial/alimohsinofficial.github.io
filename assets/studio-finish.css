@@ -166,3 +166,4 @@ html[data-experience="studio"], html[data-experience="studio"] body {
   .studio-header .motion-toggle span {display:none}
   .studio-header .experience-controls {gap:7px}
 }
+studio-navigation {display:contents}

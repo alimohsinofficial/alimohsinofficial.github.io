@@ -51,13 +51,13 @@ pages=[p for p in ROOT.rglob('*.html') if 'assets' not in p.relative_to(ROOT).pa
 refs=0;schemas=0;hashes=[];canonical=set()
 for file in pages:
     label=str(file.relative_to(ROOT));text=file.read_text(encoding='utf-8');page=Page();page.feed(text)
-    if 'class="studio-header"' in text:
-        header = re.search(r'<header class="studio-header">.*?</header>', text, re.S)[0]
-        links = re.findall(r'href="(?:[./]*)#([a-z]+)">([^<]+)</a>', header)
-        expected = [('notebook','Notebook'), ('work','Selected work'), ('profile','Profile'),
-                    ('research','Research'), ('contact','Contact')]
-        if links != expected or 'class="motion-toggle"' not in header or 'assets/motion.js' not in text:
-            errors.append(label + ': inconsistent Studio navigation')
+    if 'studio-finish.css' in text:
+        scripts = [a.get('src', '') for t,a in page.tags if t == 'script']
+        nav = [src for src in scripts if src.endswith('assets/studio-navigation.js')]
+        if (len(nav) != 1 or text.count('<studio-navigation>') != 1
+                or 'class="studio-header"' in text or 'class="studio-bottom-nav"' in text
+                or not any('assets/motion.js' in src for src in scripts[scripts.index(nav[0])+1:])):
+            errors.append(label + ': missing, duplicated or late Studio navigation')
     policies=[a.get('content','') for t,a in page.tags if t=='meta' and a.get('http-equiv','').lower()=='content-security-policy']
     if len(policies)!=1:errors.append(label+': expected one CSP')
     policy=policies[0] if policies else ''
