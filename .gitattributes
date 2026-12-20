@@ -1,0 +1,4 @@
+
+
+# Preserve imported standalone applications byte for byte, including line endings.
+projects/my/*/3d/** -text
