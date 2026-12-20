@@ -10,7 +10,7 @@ THE WEB RESUME
 
 Chief Technology Officer · AI, ML & Quantum Systems · Deep-Tech R&D & Engineering Leadership
 
-Career details are based on the supplied resume (June 2026 version); the web resume is ready for your next update.
+Resume updated in June 2026.
 
 ## Profile
 

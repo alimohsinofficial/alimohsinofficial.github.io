@@ -88,3 +88,63 @@ html[theme="dark"] .studio-landing .studio-profile-section {background:#202a37}
  .studio-detail .detail-wrap .about-full>div {display:block}
  .studio-detail .detail-wrap .about-full h2 {margin-bottom:24px}
 }
+
+@font-face {
+  font-family: Inter;
+  src: url("fonts/Inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+html[data-experience="studio"], html[data-experience="studio"] body {
+  --font-sans: Inter, "Segoe UI", sans-serif;
+  font-family: var(--font-sans);
+}
+.ui-icon, .contact-submit::after {
+  display:inline-block;
+  width:1.05em;
+  height:1.05em;
+  flex:none;
+  vertical-align:-.15em;
+  background:currentColor;
+  mask:var(--glyph) center / contain no-repeat;
+}
+.arrow-up-right, .contact-submit::after {--glyph:url("vendor/lucide/arrow-up-right.svg")}
+.arrow-up {--glyph:url("vendor/lucide/arrow-up.svg")}
+.arrow-down {--glyph:url("vendor/lucide/arrow-down.svg")}
+.arrow-left {--glyph:url("vendor/lucide/arrow-left.svg")}
+.arrow-right {--glyph:url("vendor/lucide/arrow-right.svg")}
+.radar {--glyph:url("vendor/lucide/radar.svg");font-size:1.3em}
+.contact-submit::after {content:"";margin-left:.45em}
+
+@media screen {
+  .studio-detail .cv {container-type:inline-size}
+  .studio-detail .cv .detail-back {display:none}
+  .studio-detail .cv>.page-heading {margin:32px 0 22px;padding:0;border:0}
+  .studio-detail .cv>.page-heading h1 {margin:12px 0;font-weight:550;letter-spacing:-.055em}
+  .cv .page-heading .lede {max-width:55ch;line-height:1.55;text-wrap:balance}
+  .cv .resume-toolbar {flex-wrap:wrap;gap:14px;font-size:14px;padding:0 0 26px;border-top:none}
+  .cv .resume-toolbar>span a {color:var(--accent)}
+  .cv .resume-toolbar>div {gap:8px}
+  .studio-detail .cv>section {margin:0;padding:34px 0;border:0}
+  .studio-detail .cv>section+section {border-top:1px solid var(--line)}
+  .studio-detail .cv>section h2 {font-size:clamp(25px,4cqi,36px);font-weight:520;line-height:1.2;letter-spacing:-.04em;margin:0 0 18px}
+  .cv .resume-summary .lede {font-size:17px;line-height:1.75;max-width:74ch;margin:0}
+  .cv .career {margin:0}
+  .studio-detail .cv article:is(.career-row,.education-row,.research-row) {
+    grid-template-columns: minmax(130px,20%) minmax(0,1fr);
+    gap:12px 24px;margin:0;padding:24px 0;background:none;border:0;border-radius:0;box-shadow:none;
+  }
+  .studio-detail .cv article+article {border-top:1px solid var(--line)!important}
+  .cv article :is(.period,.index) {font:500 14px/1.6 Inter,sans-serif;color:var(--accent);font-variant-numeric:tabular-nums}
+  .studio-detail .cv article h3 {font-size:clamp(20px,2.9cqi,25px);font-weight:520;letter-spacing:-.03em;line-height:1.35}
+  .cv article p:not(.eyebrow),.cv article li,.cv .achievement-list li {font-size:16px;line-height:1.7}
+  .cv article li::marker {color:var(--accent)}
+  .cv .research-row .text-link {grid-column:2;margin:0;justify-self:start}
+  @container (max-width:610px) {
+    .studio-detail .cv article:is(.career-row,.education-row,.research-row) {grid-template-columns:1fr;gap:10px}
+    .cv .research-row .text-link {grid-column:1}
+    .cv .resume-toolbar .button {padding-inline:12px}
+  }
+}
+.studio-detail .cv {width:100%;min-width:0}
+.experience-link .radar {margin-inline-end:.4em}
