@@ -459,6 +459,20 @@
       "markdown": "https://alimohsinofficial.github.io/blog/uk-php2shell-cyber-emergency/index.md",
       "path": "/blog/uk-php2shell-cyber-emergency/",
       "type": "BlogPosting"
+    },
+    {
+      "title": "Our Sofa — personal furniture project",
+      "url": "https://alimohsinofficial.github.io/projects/my/sofa/",
+      "markdown": "https://alimohsinofficial.github.io/projects/my/sofa/index.md",
+      "path": "/projects/my/sofa/",
+      "type": "WebPage"
+    },
+    {
+      "title": "Personal projects",
+      "url": "https://alimohsinofficial.github.io/projects/my/",
+      "markdown": "https://alimohsinofficial.github.io/projects/my/index.md",
+      "path": "/projects/my/",
+      "type": "CollectionPage"
     }
   ],
   "contact": {

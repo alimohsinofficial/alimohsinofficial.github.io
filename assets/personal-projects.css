@@ -1,0 +1,52 @@
+/* Shared personal-project content; the standalone 3D application has no site styles. */
+.personal-viewer-action {display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:24px 0 32px}
+.personal-viewer-action p,.personal-viewer-action .button {margin:0}
+.personal-viewer-action p {font-size:13px;line-height:1.7;color:var(--muted)}
+.personal-viewer-action .button,.personal-viewer-end .button {display:inline-flex;align-items:center;gap:20px;padding:12px 18px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:none;text-decoration:none;font-size:14px;line-height:1.5}
+.personal-viewer-action .button:hover,.personal-viewer-end .button:hover {border-color:var(--accent);color:var(--accent)}
+.personal-hero {margin:0 0 50px;padding:0;border:0;background:none}
+.personal-hero img {display:block;width:100%;height:auto;border-radius:24px}
+.personal-hero figcaption,.personal-render-grid figcaption {display:flex;justify-content:space-between;gap:14px;padding:12px 0;font:12px/1.7 var(--font-mono,Consolas,monospace);color:var(--muted)}
+.personal-story {display:grid;grid-template-columns:.65fr 1fr;gap:50px;margin:0 0 55px}
+.personal-story h2,.personal-render-section h2,.personal-viewer-end h2 {font-size:clamp(28px,3vw,42px);font-weight:400;letter-spacing:-.035em;line-height:1.2;margin:14px 0 22px}
+.personal-story p:not(.eyebrow),.personal-viewer-end>p:not(.eyebrow) {font-size:16px;line-height:1.85;color:var(--muted);margin:0 0 18px}
+.personal-facts {font-size:13px;line-height:1.7;margin:30px 0 0}
+.personal-facts>div {display:grid;grid-template-columns:90px 1fr;gap:16px;border-top:1px solid var(--line);padding:12px 0}
+.personal-facts dt {color:var(--muted)}.personal-facts dd {margin:0;color:var(--ink)}
+.personal-render-section {margin:0 0 45px}
+.personal-render-section .section-heading {margin-bottom:24px}
+.personal-render-grid {display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.personal-render-grid figure {margin:0;padding:0;min-width:0;background:none;border:0}
+.personal-render-grid img {display:block;width:100%;height:auto;border-radius:18px}
+.personal-render-grid figcaption {display:block}.personal-render-grid figcaption span {display:block;font-size:11px;opacity:.8}
+.personal-render-grid a:focus-visible {outline:2px solid var(--accent);outline-offset:5px;display:block}
+.personal-viewer-end {border-top:1px solid var(--line);padding:28px 0;margin:0 0 30px}
+.personal-project-row {display:grid;grid-template-columns:1fr 1fr;gap:35px;padding:28px 0;border-top:1px solid var(--line);align-items:center;color:var(--ink);text-decoration:none}
+.personal-project-row img {width:100%;height:auto;display:block;border-radius:24px}
+.personal-project-row h2 {font-size:38px;font-weight:400;letter-spacing:-.035em;margin:14px 0;line-height:1.2}
+.personal-project-row p:not(.eyebrow) {color:var(--muted);font-size:16px;line-height:1.8;margin-bottom:24px}
+.personal-discovery {display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin:36px 0 0;padding:35px 0;border-top:1px solid var(--line)}
+.personal-discovery h2 {font-size:clamp(29px,3vw,42px);line-height:1.2;letter-spacing:-.035em;font-weight:400;margin:15px 0 20px}
+.personal-discovery p:not(.eyebrow) {font-size:16px;line-height:1.85;color:var(--muted);margin-bottom:20px}
+.personal-discovery img {display:block;width:100%;height:auto;border-radius:24px}
+.personal-discovery .text-link {display:inline-flex;margin:8px 18px 8px 0;font-size:13px}
+.personal-tactical-heading {margin-top:35px}
+.personal-tactical-record {display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.personal-tactical-record img {display:block;width:100%;height:auto;align-self:start;filter:saturate(.65)}
+.personal-tactical-record small,.personal-tactical-record span {font-size:11px;line-height:1.7;color:var(--accent)}
+.personal-tactical-record h3 {font-size:27px;margin:10px 0;line-height:1.25}
+.personal-tactical-record p {font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 15px}
+html[data-experience="tactical"] .personal-hero img,html[data-experience="tactical"] .personal-render-grid img,html[data-experience="tactical"] .personal-project-row img {border-radius:0}
+html[data-experience="tactical"] .personal-viewer-action .button,html[data-experience="tactical"] .personal-viewer-end .button {border:0;border-bottom:1px solid var(--accent);border-radius:0;padding:12px 0;color:var(--accent);font-family:Consolas,monospace}
+html[data-experience="tactical"] .personal-story {grid-template-columns:1fr;gap:5px}
+html[data-experience="tactical"] .personal-story h2,html[data-experience="tactical"] .personal-render-section h2,html[data-experience="tactical"] .personal-viewer-end h2 {font-weight:700;letter-spacing:0;font-size:30px}
+html[data-experience="tactical"] .personal-project-row h2 {font-weight:700;letter-spacing:0;font-size:30px}
+html[data-experience="tactical"] .personal-render-grid {gap:20px}
+@media(max-width:700px) {
+ .personal-story,.personal-project-row,.personal-discovery,.personal-tactical-record {grid-template-columns:1fr;gap:22px}
+ .personal-render-grid {grid-template-columns:1fr;gap:20px}
+ .personal-viewer-action {gap:12px}.personal-viewer-action .button,.personal-viewer-end .button {min-height:44px}
+ .personal-hero img,.personal-project-row img,.personal-discovery img {border-radius:18px}
+ .personal-tactical-record img {max-width:100%}
+ .personal-project-row h2 {font-size:32px}
+}

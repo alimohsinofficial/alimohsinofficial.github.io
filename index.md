@@ -129,3 +129,7 @@ Deep reinforcement learning / Published research
 Contact fields: Full name, Email address, Subject and Message. Native submission opens Google Forms confirmation in a new tab.
 
 Google Forms handles this message. Confirmation opens in a new tab. [Open Google form directly ↗](https://docs.google.com/forms/d/e/1FAIpQLSfTnbNq_cn2CfGCwQTtUNxg5z5Db9USCzMUQllkSMwnDvtIzg/viewform)
+
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).

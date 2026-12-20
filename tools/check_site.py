@@ -28,7 +28,26 @@ def local_target(page,value):
     if u.path.endswith('/'):path/= 'index.html'
     return path
 
-pages=[p for p in ROOT.rglob('*.html') if 'assets' not in p.relative_to(ROOT).parts]
+# Standalone project applications are preserved verbatim, not rewritten into the portfolio template.
+# The explicit import registry and mandatory hashes prevent blanket exemptions.
+standalone=set()
+import_file=ROOT/'projects/my/import-manifest.json'
+imported=json.loads(import_file.read_text(encoding='utf-8'))['files'] if import_file.exists() else []
+for entry in imported:
+    target=(ROOT/entry['path']).resolve()
+    if not target.is_relative_to(ROOT/'projects/my') or not target.is_file():
+        errors.append('Invalid imported project file: '+entry['path']);continue
+    if hashlib.sha256(target.read_bytes()).hexdigest()!=entry['sha256']:
+        errors.append('Imported original changed: '+entry['path'])
+    if entry.get('kind')=='standalone-html':
+        standalone.add(target)
+        imported_page=Page();imported_page.feed(target.read_text(encoding='utf-8'))
+        for tag,attrs in imported_page.tags:
+            for attr in ['src','href']:
+                if attr in attrs:
+                    dependency=local_target(target,attrs[attr])
+                    if dependency and not dependency.exists():errors.append('Missing standalone dependency: '+str(dependency))
+pages=[p for p in ROOT.rglob('*.html') if 'assets' not in p.relative_to(ROOT).parts and p.resolve() not in standalone]
 refs=0;schemas=0;hashes=[];canonical=set()
 for file in pages:
     label=str(file.relative_to(ROOT));text=file.read_text(encoding='utf-8');page=Page();page.feed(text)
@@ -79,5 +98,5 @@ if not all(h in (ROOT/'_headers').read_text(encoding='utf-8') for h in hashes):e
 if (ROOT/'feed.xml').exists():errors.append('RSS feed file still exists')
 for p in ROOT.glob('assets/*.js'):
     if 'feed.xml' in p.read_text(encoding='utf-8'):errors.append(str(p.relative_to(ROOT))+': RSS reference')
-print(json.dumps({'HTML_pages':len(pages),'local_references':refs,'JSON_LD_graphs':schemas,'Markdown_pages':len(manifest['pages']),'sitemap_URLs':len(urls),'CSP_hashes':'valid' if not errors else 'see errors','errors':errors},indent=2))
+print(json.dumps({'HTML_pages':len(pages),'standalone_viewers':len(standalone),'verified_imports':len(imported),'local_references':refs,'JSON_LD_graphs':schemas,'Markdown_pages':len(manifest['pages']),'sitemap_URLs':len(urls),'CSP_hashes':'valid' if not errors else 'see errors','errors':errors},indent=2))
 sys.exit(bool(errors))

@@ -86,3 +86,7 @@ Studio HTML pages are the canonical public content. Tactical is an alternate int
 [Open the contact page](https://alimohsinofficial.github.io/contact/) or [use the public Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfTnbNq_cn2CfGCwQTtUNxg5z5Db9USCzMUQllkSMwnDvtIzg/viewform). It contains Full name, Email address, Subject, and Message fields. Submission opens Google’s confirmation; the portfolio does not report delivery.
 
 Browser location lookup and device geolocation are optional visitor controls. They are unrelated to the portfolio facts and are not needed to read the site.
+
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).

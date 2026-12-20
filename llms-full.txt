@@ -1,4 +1,6 @@
-# Mohsin Ali — complete public content
+# Mohsin Ali — full public site content
+
+Source: https://alimohsinofficial.github.io/about/
 
 # About Mohsin Ali
 
@@ -70,7 +72,10 @@ Creative & agent tools
 
 [Say hello ↗](https://alimohsinofficial.github.io/contact/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/agents/
 
 # Content for AI agents
 
@@ -161,7 +166,14 @@ Studio HTML pages are the canonical public content. Tactical is an alternate int
 
 Browser location lookup and device geolocation are optional visitor controls. They are unrelated to the portfolio facts and are not needed to read the site.
 
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).
+
+
 ---
+
+Source: https://alimohsinofficial.github.io/blog/a-new-home/
 
 # A new home for the work, and the thinking behind it
 
@@ -197,7 +209,10 @@ This opening note was prepared with AI assistance from the portfolio brief. Proj
 
 [More from the notebook ↗](https://alimohsinofficial.github.io/blog/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/blog/
 
 # The field notebook
 
@@ -237,7 +252,10 @@ A GROWING NOTEBOOK
 
 Upcoming themes include interpretable industrial AI, agent-assisted development, quantum systems, and research in production. Articles prepared with AI assistance are labelled individually.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/contact/
 
 # Contact
 
@@ -259,7 +277,10 @@ Based in Dhaka, Bangladesh · UTC +06:00
 
 [LinkedIn ↗](https://www.linkedin.com/in/imalimohsin/)[GitHub ↗](https://github.com/alimohsinofficial)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/
 
 # Portfolio, engineering & field notes
 
@@ -393,7 +414,14 @@ Contact fields: Full name, Email address, Subject and Message. Native submission
 
 Google Forms handles this message. Confirmation opens in a new tab. [Open Google form directly ↗](https://docs.google.com/forms/d/e/1FAIpQLSfTnbNq_cn2CfGCwQTtUNxg5z5Db9USCzMUQllkSMwnDvtIzg/viewform)
 
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).
+
+
 ---
+
+Source: https://alimohsinofficial.github.io/privacy/
 
 # Privacy and site data
 
@@ -425,7 +453,10 @@ Use the [contact form](https://alimohsinofficial.github.io/contact/) for privacy
 
 Updated 14 October 2026.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/acoustic-ai-aquaculture/
 
 # AI-AFS
 
@@ -469,7 +500,10 @@ An underwater-sound system for detecting feeding behaviour in recirculating-aqua
 
 Evaluation figures come from the supplied resume; they describe the reported dataset evaluation and are not a claim of universal field performance.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/
 
 # Selected work
 
@@ -547,7 +581,14 @@ Nine mobile titles, from card games to Bluetooth utilities.
 
 [Explore Android work ↗](https://alimohsinofficial.github.io/projects/android-apps/)
 
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).
+
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/physics-informed-modelling/
 
 # Physics-informed modelling
 
@@ -589,7 +630,10 @@ Physics-informed neural-network models for bioprocess yield optimisation, alongs
 
 These are the results described in the supplied resume. A detailed experimental report is not included in the source materials.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/portfolio-delivery-platform/
 
 # R&D delivery platform
 
@@ -629,7 +673,10 @@ An internal project-management platform for coordinating Quantonova's multi-proj
 
 This is an internal system; source code and a public demo are not supplied.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/quantairsense/
 
 # QuantAirSense
 
@@ -673,7 +720,10 @@ An AI compressed-air monitoring platform for UK SME manufacturers, developed wit
 
 Figures are reported in the supplied resume and describe project validation, rather than guarantees for a new installation. The resume also reports 1% false positives, zero false negatives, and approximately 2 tonnes of annual CO₂ reduction per site.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/research/
 
 # Research & publications
 
@@ -733,7 +783,10 @@ Architecture, portfolio delivery, academic partnerships, and commercially useful
 
 Publication credits and links were carried forward from the existing portfolio and supplied resume.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/resume/
 
 # Web resume
 
@@ -872,7 +925,10 @@ Three student conference papers
 
 Bangla; English — advanced reading, intermediate writing and speaking.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/agentforge/
 
 # AgentForge — logo design
 
@@ -1024,7 +1080,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `AgentForge-cleanup-backup-20261010/AgentForge-final.pdf`
   File created 10 Oct 2026 · modified 21 Jul 2026
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/incodetechnology-uk/
 
 # incodetechnology.uk — logo design
 
@@ -1104,7 +1163,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `incodetechnology.uk/v1/logo.psd`
   File created 29 Dec 2024 · modified 29 Dec 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/quantidiumai/
 
 # quantidiumai — logo design
 
@@ -1150,7 +1212,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `quantidiumai/v0/quantidiumai logo.psd`
   File created 30 Jun 2026 · modified 30 Jun 2026
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/taka-digital/
 
 # taka.digital — logo design
 
@@ -1199,7 +1264,10 @@ File modified 02 Feb 2026
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/cambridgeflair-co-uk/
 
 # cambridgeflair.co.uk — logo design
 
@@ -1231,7 +1299,10 @@ File modified 31 Jan 2026
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/quantonova/
 
 # Quantonova — logo design
 
@@ -1280,7 +1351,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `Quantonova/Quantonova.psd`
   File created 07 Jan 2025 · modified 07 Jan 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/nextaifusion-com/
 
 # nextaifusion.com — logo design
 
@@ -1338,7 +1412,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `nextaifusion.com/v0/logo.psd`
   File created 05 Dec 2025 · modified 05 Dec 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/intellicreate-co-uk/
 
 # intellicreate.co.uk — logo design
 
@@ -1516,7 +1593,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `intellicreate.co.uk/v2/selected upscaled/0not black/Gemini_Generated_Image_ahyj0pahyj0pahyj.ai`
   File created 30 Oct 2025 · modified 30 Oct 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/bellacet/
 
 # bellacet — logo design
 
@@ -1598,7 +1678,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `bellacet/v1/bellacet-v1 (2).psd`
   File created 22 Oct 2025 · modified 22 Oct 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/livingstone/
 
 # livingstone — logo design
 
@@ -1629,7 +1712,10 @@ File modified 22 Oct 2025
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/oceanlink/
 
 # OceanLink — logo design
 
@@ -1665,7 +1751,10 @@ File modified 27 Sep 2025
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/smartroundabout-co-uk/
 
 # smartroundabout.co.uk — logo design
 
@@ -1699,7 +1788,10 @@ File modified 12 Sep 2025
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/trackgenesis/
 
 # trackgenesis — logo design
 
@@ -1732,7 +1824,10 @@ File modified 31 Jan 2024
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/alimohsinofficial-github-io/
 
 # alimohsinofficial.github.io — logo design
 
@@ -1771,7 +1866,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `alimohsinofficial.github.io/v0/logo.psd`
   File created 02 Jun 2025 · modified 02 Jun 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/ai4multigis/
 
 # AI4MultiGIS — logo design
 
@@ -1834,7 +1932,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `AI4MultiGIS/selected/logo.psd`
   File created 16 Jan 2025 · modified 16 Jan 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/nanorail/
 
 # nanoRail — logo design
 
@@ -1879,7 +1980,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `nanoRail/logo.psd`
   File created 13 Jan 2025 · modified 13 Jan 2025
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/adsync360/
 
 # adsync360 — logo design
 
@@ -1920,7 +2024,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `adsync360/v1/logo [Recovered2].ai`
   File created 29 Dec 2024 · modified 29 Dec 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/canvas-of-hope/
 
 # Canvas of hope — logo design
 
@@ -1989,7 +2096,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `Canvas of hope/logo-v1.psd`
   File created 25 Dec 2024 · modified 25 Dec 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/mediprospects-co-uk/
 
 # Mediprospects.co.uk — logo design
 
@@ -2040,7 +2150,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `Mediprospects.co.uk/v1/mr_logo007-attachments/mp.pdf`
   File created 22 Dec 2024 · modified 16 Oct 2018
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/canvas-of-life-by-anny/
 
 # canvas of life by anny — logo design
 
@@ -2081,7 +2194,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `canvas of life by anny/logo/logo.psd`
   File created 29 Nov 2024 · modified 29 Nov 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/pqcshift/
 
 # PQCshift — logo design
 
@@ -2123,7 +2239,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `PQCshift/old/horizon quantosniff logo.psd`
   File created 10 Nov 2024 · modified 10 Nov 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/urban-taste-travels/
 
 # Urban Taste Travels — logo design
 
@@ -2164,7 +2283,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `Urban Taste Travels/logo.psd`
   File created 01 Jul 2024 · modified 01 Jul 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/ai360degree/
 
 # AI360Degree — logo design
 
@@ -2208,7 +2330,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `AI360Degree/logo.psd`
   File created 27 Jun 2024 · modified 27 Jun 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/143play/
 
 # 143play — logo design
 
@@ -2480,7 +2605,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `143play/v6/3d/143Play_logo_3d.ai`
   File created 18 Aug 2022 · modified 18 Aug 2022
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/microinvestica-com/
 
 # microinvestica.com — logo design
 
@@ -2553,7 +2681,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `microinvestica.com/web1/gradient-accounting-logo-with-tagline/4929924.eps`
   File created 25 Mar 2024 · modified 15 Jan 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/arise/
 
 # arise — logo design
 
@@ -2593,7 +2724,10 @@ File modified 16 Mar 2024
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/safetechnologia-com/
 
 # safetechnologia.com — logo design
 
@@ -2664,7 +2798,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `safetechnologia.com/v2/logo_icon.psd`
   File created 02 Jan 2024 · modified 02 Jan 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/impactofwe-com/
 
 # impactofwe.com — logo design
 
@@ -2708,7 +2845,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `impactofwe.com/v1/impactofwe_logo.ai`
   File created 09 Jan 2024 · modified 09 Jan 2024
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/quantotrace/
 
 # QuantoTrace — logo design
 
@@ -2746,7 +2886,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `QuantoTrace/QuantoTrace.psd`
   File created 18 Dec 2023 · modified 18 Dec 2023
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/net0chain/
 
 # net0chain — logo design
 
@@ -2786,7 +2929,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `net0chain/net0chain.psd`
   File created 24 Apr 2023 · modified 24 Apr 2023
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/imchartered-co-uk/
 
 # imchartered.co.uk — logo design
 
@@ -2845,7 +2991,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `imchartered.co.uk/logo.psd`
   File created 30 Jul 2020 · modified 30 Jul 2020
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/medihis/
 
 # mediHIS — logo design
 
@@ -2888,7 +3037,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `mediHIS/logo-text.psd`
   File created 29 Jan 2022 · modified 29 Jan 2022
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/open-world-gaming/
 
 # open world gaming — logo design
 
@@ -2920,7 +3072,10 @@ File modified 10 Jan 2022
 
 [All logo projects ↗](https://alimohsinofficial.github.io/design/logos/)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/bdunicompare-com/
 
 # bdunicompare.com — logo design
 
@@ -3060,7 +3215,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `bdunicompare.com/v6/logo.psd`
   File created 09 Jan 2022 · modified 12 Sep 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/elite/
 
 # elite — logo design
 
@@ -3105,7 +3263,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `elite/elite_logo-512fb.psd`
   File created 01 Nov 2021 · modified 01 Nov 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/bdnationalsurvey-com/
 
 # bdnationalsurvey.com — logo design
 
@@ -3171,7 +3332,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `bdnationalsurvey.com/logo.psd`
   File created 21 Aug 2021 · modified 21 Aug 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/xrtes/
 
 # xRTES — logo design
 
@@ -3238,7 +3402,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `xRTES/xRTES-all - Copy.psd`
   File created 28 Jun 2021 · modified 28 Jun 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/itgov-xyz/
 
 # itgov.xyz — logo design
 
@@ -3278,7 +3445,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `itgov.xyz/it-governance-institute.psd`
   File created 30 Jan 2021 · modified 30 Jan 2021
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/geit/
 
 # GEIT — logo design
 
@@ -3325,7 +3495,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `GEIT/SMART GEIT LOGO/logo512.psd`
   File created 23 Dec 2020 · modified 23 Dec 2020
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/mediprospects-ai/
 
 # mediprospects.ai — logo design
 
@@ -3483,7 +3656,10 @@ Original files without a browser preview
   Created 22 Oct 2019 · modified 22 Oct 2019
   Oversized source image; metadata retained, preview not published.
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/itknowledgeltd-com/
 
 # itknowledgeltd.com — logo design
 
@@ -3532,7 +3708,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `itknowledgeltd.com/logo.psd`
   File created 27 Jan 2020 · modified 27 Jan 2020
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/qater/
 
 # qater — logo design
 
@@ -3573,7 +3752,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `qater/logo2.psd`
   File created 03 Jan 2020 · modified 03 Jan 2020
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/supportbd/
 
 # supportbd — logo design
 
@@ -3676,7 +3858,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `supportbd/v2/logo.psd`
   File created 14 Apr 2019 · modified 14 Apr 2019
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/buyzooba/
 
 # buyzooba — logo design
 
@@ -3764,7 +3949,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `buyzooba/v2/logo.psd`
   File created 29 Mar 2019 · modified 29 Mar 2019
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/incorelab/
 
 # incorelab — logo design
 
@@ -3816,7 +4004,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `incorelab/logo.psd`
   File created 04 Jan 2019 · modified 04 Jan 2019
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/anchorbd/
 
 # anchorbd — logo design
 
@@ -3866,7 +4057,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `anchorbd/logo.psd`
   File created 02 Jan 2019 · modified 02 Jan 2019
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/englishsociety/
 
 # EnglishSociety — logo design
 
@@ -3937,7 +4131,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `EnglishSociety/EnglishSocietyLogo/EnglishSocietyLogo.psd`
   File created 28 Jun 2018 · modified 28 Jun 2018
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/setmylife/
 
 # SetMyLife — logo design
 
@@ -3983,7 +4180,10 @@ Editable originals remain in the source archive; previews above are available fo
 - `SetMyLife/SetMyLifeLogo/SetMyLifeLogo.psd`
   File created 17 Jun 2018 · modified 17 Jun 2018
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/design/logos/
 
 # Logo design archive
 
@@ -4385,7 +4585,10 @@ VIEW VERSIONS ↗
 
 [Download searchable catalogue JSON ↗](https://alimohsinofficial.github.io/assets/logos/catalog.json)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/projects/android-apps/
 
 # Android apps & games
 
@@ -4497,7 +4700,10 @@ Names come from my earlier resume. Recovered icons are credited to the matching 
 
 [IRCICI developer archive / 24 May 2017 ↗](https://web.archive.org/web/20170524101117/https://play.google.com/store/apps/developer?id=IRCICI)
 
+
 ---
+
+Source: https://alimohsinofficial.github.io/blog/uk-php2shell-cyber-emergency/
 
 # PHP2Shell: the UK’s October cyber emergency, explained
 
@@ -4659,3 +4865,55 @@ This article prioritises upstream maintainers, government agencies, affected org
 **AI disclosure:** Research, drafting and the original explanatory diagram were prepared with AI assistance for this portfolio. This article reports public-source research; it does not claim a firsthand investigation, private telemetry or interviews with affected organisations.
 
 [More from the notebook ↗](https://alimohsinofficial.github.io/blog/)
+
+
+---
+
+Source: https://alimohsinofficial.github.io/projects/my/sofa/
+
+# Our Sofa
+
+Personal project / Furniture design & 3D visualisation
+
+A four-piece sofa, explored through material studies, rendered views, and an interactive 3D model.
+
+[Explore the 3D sofa](https://alimohsinofficial.github.io/projects/my/sofa/3d/) — opens as a standalone page.
+
+## The project
+
+A personal furniture project for home: a warm-grey sofa with a left divan, single and double seating modules, a separate ottoman, and peach-orange accent cushions. The render set records the assembled design from the front, rear, and both sides. The interactive model lets you rotate the sofa, inspect measurements, separate its four pieces, and adjust the layout.
+
+Category: Personal project. Focus: Furniture design and 3D visualisation. Format: render study and browser-based 3D viewer. Materials: warm-grey upholstery and peach-orange accents.
+
+## Renders
+
+- [Studio render](https://alimohsinofficial.github.io/projects/my/sofa/renders/sofa-studio.png) — Assembled modular layout.
+- [Front view](https://alimohsinofficial.github.io/projects/my/sofa/renders/sofa-front.png) — Front render of the sofa, with the left divan and separate ottoman.
+- [Rear view](https://alimohsinofficial.github.io/projects/my/sofa/renders/sofa-rear.png) — Rear render showing the sofa back and arrangement of its modules.
+- [Left view](https://alimohsinofficial.github.io/projects/my/sofa/renders/sofa-left.png) — Left-side sofa render showing the depth of the divan.
+- [Right view](https://alimohsinofficial.github.io/projects/my/sofa/renders/sofa-right.png) — Right-side sofa render showing the arm and upholstery profile.
+
+## Interactive model
+
+Switch between preset views, inspect measurements, separate the four modules, adjust the divan length, and show or hide cushions and the ottoman. The copied viewer is preserved byte for byte and runs independently of the Studio and Tactical skins.
+
+[Personal projects](https://alimohsinofficial.github.io/projects/my/)
+
+
+---
+
+Source: https://alimohsinofficial.github.io/projects/my/
+
+# Personal projects
+
+Self-directed projects, design studies, and things I make for home.
+
+## Our Sofa
+
+A four-piece sofa, from material studies and rendered views to an interactive 3D model.
+
+- [Project page](https://alimohsinofficial.github.io/projects/my/sofa/)
+- [Project Markdown](https://alimohsinofficial.github.io/projects/my/sofa/index.md)
+- [Interactive 3D viewer](https://alimohsinofficial.github.io/projects/my/sofa/3d/)
+
+Category: personal project / furniture and 3D visualisation.

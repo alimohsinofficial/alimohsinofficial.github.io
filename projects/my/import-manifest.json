@@ -1,0 +1,41 @@
+{
+  "description": "Verbatim third-party-to-this-repository project imports. Only standalone HTML files listed here are exempt from portfolio-template metadata rules; hashes are mandatory.",
+  "files": [
+    {
+      "source": "3d/index.html",
+      "path": "projects/my/sofa/3d/index.html",
+      "sha256": "2e968937cc5ab18a9fa43efeabb9d81e7c6e88f9cb8fd9bc2e8589550bcb8fa8",
+      "kind": "standalone-html"
+    },
+    {
+      "source": "sofa-front.png",
+      "path": "projects/my/sofa/renders/sofa-front.png",
+      "sha256": "78b1a5922e7ff6f5a8be48a91a76d39e434f64a9ff2bcbb5256623a0fe4daf61",
+      "kind": "original-render"
+    },
+    {
+      "source": "sofa-left.png",
+      "path": "projects/my/sofa/renders/sofa-left.png",
+      "sha256": "cb8c86b7c90753e035a7ccf8cbf0cb297851fe0d4e07de394e5ca4ccb9c7c826",
+      "kind": "original-render"
+    },
+    {
+      "source": "sofa-rear.png",
+      "path": "projects/my/sofa/renders/sofa-rear.png",
+      "sha256": "5e37d78a3bd17d74eda37023875c54ccd4519569231c7a8fb16a408087b183dc",
+      "kind": "original-render"
+    },
+    {
+      "source": "sofa-right.png",
+      "path": "projects/my/sofa/renders/sofa-right.png",
+      "sha256": "33933e420dacc4255418b43f63ce9d0b50f404cb27adb4da755d7608e57bbbbb",
+      "kind": "original-render"
+    },
+    {
+      "source": "sofa-studio.png",
+      "path": "projects/my/sofa/renders/sofa-studio.png",
+      "sha256": "343b969a736c3a19f89d2d696bb2accef31e3bc9e0daf382a2b3b19b12cbd9ad",
+      "kind": "original-render"
+    }
+  ]
+}

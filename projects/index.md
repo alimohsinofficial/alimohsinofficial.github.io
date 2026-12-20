@@ -73,3 +73,7 @@ EARLIER WORK / ANDROID
 Nine mobile titles, from card games to Bluetooth utilities.
 
 [Explore Android work ↗](https://alimohsinofficial.github.io/projects/android-apps/)
+
+## Personal projects
+
+[Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).
