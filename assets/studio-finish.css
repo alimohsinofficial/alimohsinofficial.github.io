@@ -148,3 +148,21 @@ html[data-experience="studio"], html[data-experience="studio"] body {
 }
 .studio-detail .cv {width:100%;min-width:0}
 .experience-link .radar {margin-inline-end:.4em}
+
+.studio-header .motion-toggle {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:7px 9px;border:1px solid var(--line);border-radius:6px;
+  color:var(--ink);background:transparent;font:500 12px/1.5 Inter,sans-serif;
+  min-height:34px;white-space:nowrap;cursor:pointer;
+}
+.studio-header .motion-toggle[hidden] {display:none}
+.studio-header .motion-toggle svg {width:14px;height:14px}
+.studio-header .motion-toggle:hover {border-color:var(--accent)}
+.studio-header .motion-toggle[aria-pressed="false"] svg {opacity:.45}
+.studio-header nav a {font-weight:500}
+@media(max-width:900px) {
+  .studio-header nav {display:none}
+  .studio-header .motion-toggle {width:34px;padding:7px;min-height:44px}
+  .studio-header .motion-toggle span {display:none}
+  .studio-header .experience-controls {gap:7px}
+}
