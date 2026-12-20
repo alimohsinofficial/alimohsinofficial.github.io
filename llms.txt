@@ -89,3 +89,5 @@ The Markdown files mirror the public HTML pages. Tactical is a presentation of t
 
 - [Our Sofa — personal furniture project](https://alimohsinofficial.github.io/projects/my/sofa/index.md): WebPage; [HTML](https://alimohsinofficial.github.io/projects/my/sofa/).
 - [Personal projects](https://alimohsinofficial.github.io/projects/my/index.md): CollectionPage; [HTML](https://alimohsinofficial.github.io/projects/my/).
+
+- [Splice — portable FFmpeg video editor for Windows](https://alimohsinofficial.github.io/projects/my/splice/index.md) · [Features and Windows download](https://alimohsinofficial.github.io/projects/my/splice/)

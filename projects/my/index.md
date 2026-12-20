@@ -11,3 +11,5 @@ A four-piece sofa, from material studies and rendered views to an interactive 3D
 - [Interactive 3D viewer](https://alimohsinofficial.github.io/projects/my/sofa/3d/)
 
 Category: personal project / furniture and 3D visualisation.
+
+- [Splice — portable FFmpeg video editor for Windows](https://alimohsinofficial.github.io/projects/my/splice/index.md) · [Features and Windows download](https://alimohsinofficial.github.io/projects/my/splice/)

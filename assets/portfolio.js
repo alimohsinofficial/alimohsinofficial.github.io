@@ -27,7 +27,7 @@
       {title:'Physics-informed modelling',category:'Applied research',path:'/projects/physics-informed-modelling/',text:'Physical constraints meet bioprocess optimisation.',value:'0.913',label:'Reported R²'},
       {title:'R&D delivery platform',category:'Software systems',path:'/projects/portfolio-delivery-platform/',text:'Documentation, coordination, and compliance.',value:'48',label:'Platform modules'}
     ],
-    personalProjects: [{title:'Our Sofa',category:'Personal project / Furniture & 3D',path:'/projects/my/sofa/',text:'A four-piece sofa, rendered from every angle and explored in an interactive 3D model.',image:'/projects/my/sofa/renders/sofa-studio-768.webp',viewer:'/projects/my/sofa/3d/'}],
+    personalProjects: [{title:'Splice',category:'Personal project / Windows x64',path:'/projects/my/splice/',text:'Portable FFmpeg video editor. Explore the tools and download version 0.5.6.',image:'/projects/my/splice/timeline.svg'}, {title:'Our Sofa',category:'Personal project / Furniture & 3D',path:'/projects/my/sofa/',text:'A four-piece sofa, rendered from every angle and explored in an interactive 3D model.',image:'/projects/my/sofa/renders/sofa-studio-768.webp',viewer:'/projects/my/sofa/3d/'}],
     articles: [
       {"title":"PHP2Shell: the UK’s October cyber emergency, explained","path":"/blog/uk-php2shell-cyber-emergency/","category":"Security","date":"26 OCT 2026","kind":"AI-assisted security analysis","text":"Verified UK response, corrected breach claims, and a practical recovery checklist."},
       {title:'A new home for the work, and the thinking behind it',path:'/blog/a-new-home/',category:'Field notes',date:'14 OCT 2026',kind:'AI-assisted site note'}

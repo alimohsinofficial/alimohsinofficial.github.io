@@ -212,4 +212,7 @@
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-VaE9xMem95lFtAhoP+vwZj3GZHCvX5xbUiqq7jscBUU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://get.geojs.io; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action https://docs.google.com; frame-ancestors 'none'
 
 /projects/my/
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-6D5SwKp8AtWEvijJirnmwrd/wpIaT7YLbcXe3dHLQYQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://get.geojs.io; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action https://docs.google.com; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-EfNqRp3wccq4Ki8DXVIqJNIBIgSjEl68CVk3DX9J+0I='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://get.geojs.io; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action https://docs.google.com; frame-ancestors 'none'
+
+/projects/my/splice/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-DLSFVkj1T5nOInSMesaNqk2RrpxGsSZ9+GpVWVAtJsU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://get.geojs.io; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action https://docs.google.com; frame-ancestors 'none'

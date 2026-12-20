@@ -90,3 +90,5 @@ Browser location lookup and device geolocation are optional visitor controls. Th
 ## Personal projects
 
 [Our Sofa](https://alimohsinofficial.github.io/projects/my/sofa/) — a modular sofa design with five renders and an interactive 3D viewer. [All personal projects](https://alimohsinofficial.github.io/projects/my/).
+
+- [Splice — portable FFmpeg video editor for Windows](https://alimohsinofficial.github.io/projects/my/splice/index.md) · [Features and Windows download](https://alimohsinofficial.github.io/projects/my/splice/)

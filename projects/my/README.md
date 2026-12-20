@@ -12,3 +12,11 @@ Each project lives at `projects/my/<slug>/`:
 Register copied, unmodified files in `import-manifest.json` with SHA-256 checksums. The site checker validates the checksum of every registered file and checks that a standalone viewer’s local dependencies exist. It applies the portfolio’s CSP, metadata and Markdown checks to the surrounding collection and project pages, without rewriting imported applications.
 
 For Sofa, only the current self-contained viewer and current renders were published. Build dependencies, previous versions, references, tests and local working files are not deployment assets. No build is required to view the copied application.
+
+## Software releases
+
+Keep each app under projects/my/<slug>/ with its page, Markdown and artwork.
+Store downloadable archives and SHA256SUMS.txt under releases/<version>/<platform-architecture>/.
+Preserve released versions. Register each archive digest in import-manifest.json.
+Splice ships as the unchanged Windows executable, setup instructions and asset licenses.
+The app installs FFmpeg separately. Do not include local preferences or build caches.
