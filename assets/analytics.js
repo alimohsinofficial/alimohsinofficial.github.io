@@ -37,6 +37,19 @@
     tag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,
       page_location:origin + page(), page_referrer:/^https?:/.test(document.referrer) ? new URL(document.referrer).origin : '',
       cookie_domain:'none',cookie_flags:'SameSite=Lax;Secure'});
+    function trackSplice(event) {
+      if (choice !== 'yes' || (event.type === 'auxclick' && event.button !== 1)) return;
+      const link = event.target.closest('a[href]');
+      if (!link) return;
+      const name = link.href === 'https://splice-edit.github.io/' ? 'splice_site_click'
+        : link.href === 'https://github.com/splice-edit/splice-edit.github.io' ? 'splice_repo_click' : null;
+      if (name) tag('event', name, {
+        send_to: id, page_location: origin + page(), link_url: link.href,
+        link_domain: link.hostname, outbound: true
+      });
+    }
+    document.addEventListener('click', trackSplice, true);
+    document.addEventListener('auxclick', trackSplice, true);
     view();
     if (tactical) addEventListener('hashchange',view);
     const script = document.createElement('script');

@@ -38,12 +38,6 @@
       "path": "projects/my/sofa/renders/sofa-studio.png",
       "sha256": "343b969a736c3a19f89d2d696bb2accef31e3bc9e0daf382a2b3b19b12cbd9ad",
       "kind": "original-render"
-    },
-    {
-      "source": "Splice 0.5.6 portable distribution",
-      "path": "projects/my/splice/releases/0.5.6/windows-x64/Splice-0.5.6-windows-x64.zip",
-      "sha256": "79bf11be7d423a422cd39a04ade15105d4fc149699d7d9204c636290342f0063",
-      "kind": "release-zip"
     }
   ]
 }

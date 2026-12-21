@@ -18,5 +18,4 @@ For Sofa, only the current self-contained viewer and current renders were publis
 Keep each app under projects/my/<slug>/ with its page, Markdown and artwork.
 Store downloadable archives and SHA256SUMS.txt under releases/<version>/<platform-architecture>/.
 Preserve released versions. Register each archive digest in import-manifest.json.
-Splice ships as the unchanged Windows executable, setup instructions and asset licenses.
-The app installs FFmpeg separately. Do not include local preferences or build caches.
+Splice maintains its own releases at https://splice-edit.github.io/. Keep only the portfolio overview and links here.

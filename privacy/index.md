@@ -8,7 +8,7 @@ This static portfolio uses Google Analytics 4 only if you allow analytics cookie
 
 ## Optional analytics
 
-With permission, Google receives page views, a browser identifier, visit timing, referral origin and device information. Google uses network information to estimate location. Reports show visitor and session counts. Advertising features and automatic form and search tracking are off. Declining stops future tracking here and removes the site’s analytics cookies. It does not erase previously collected reports. Use Change analytics choice on the privacy page to update your preference.
+With permission, Google receives page views, clicks to the Splice website and its GitHub repository, a browser identifier, visit timing, referral origin and device information. Google uses network information to estimate location. Reports show visitor and session counts. Advertising features and automatic form and search tracking are off. Declining stops future tracking here and removes the site’s analytics cookies. It does not erase previously collected reports. Use Change analytics choice on the privacy page to update your preference.
 
 ## Preferences and browser details
 

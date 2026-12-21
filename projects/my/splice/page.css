@@ -5,11 +5,6 @@
 .splice-guide section {border-top:1px solid var(--line);padding:26px 0;margin:0}
 .splice-guide h2 {font-size:clamp(23px,2.25vw,34px);line-height:1.22;letter-spacing:-.03em;margin:0 0 16px}
 .splice-guide p,.splice-guide li {font-size:16px;line-height:1.72;max-width:72ch;margin:0 0 12px}
-.splice-guide ol {padding-left:1.3em}
-.splice-guide code {font:14px/1.65 Consolas,monospace}
-.splice-guide a {text-decoration:underline;text-underline-offset:4px}
-.splice-guide summary {cursor:pointer;font-weight:600}
-.splice-guide details {margin:16px 0}
 .splice-guide .splice-row {display:grid;grid-template-columns:30% 1fr;gap:5%;padding:15px 0;border-top:1px solid var(--line)}
 .splice-row h3 {margin:0;font:600 17px/1.55 Inter,sans-serif}
 .splice-row p {margin:0}
