@@ -1,6 +1,6 @@
-# Splice — portable FFmpeg video editor for Windows
+# Splice Edit — portable FFmpeg video editor for Windows
 
-I built Splice to turn several moments from a long recording into one MP4. The native Windows interface puts FFmpeg’s trimming, cropping and joining tools on a visual timeline.
+I built Splice Edit to turn several moments from a long recording into one MP4. The native Windows interface puts FFmpeg’s trimming, cropping and joining tools on a visual timeline.
 
 [Official website and Windows downloads](https://splice-edit.github.io/) · [GitHub repository](https://github.com/splice-edit/splice-edit.github.io)
 
@@ -14,4 +14,4 @@ Drag to crop, rotate or flip the picture. Switch between free cropping and squar
 
 ## Export one MP4
 
-Combine clips with different dimensions and frame rates. For compatible footage that needs no edits, Splice can copy the original streams without re-encoding.
+Combine clips with different dimensions and frame rates. For compatible footage that needs no edits, Splice Edit can copy the original streams without re-encoding.

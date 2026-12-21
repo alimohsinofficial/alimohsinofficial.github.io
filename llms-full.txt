@@ -433,7 +433,7 @@ This static portfolio uses Google Analytics 4 only if you allow analytics cookie
 
 ## Optional analytics
 
-With permission, Google receives page views, clicks to the Splice website and its GitHub repository, a browser identifier, visit timing, referral origin and device information. Google uses network information to estimate location. Reports show visitor and session counts. Advertising features and automatic form and search tracking are off. Declining stops future tracking here and removes the site’s analytics cookies. It does not erase previously collected reports. Use Change analytics choice on the privacy page to update your preference.
+With permission, Google receives page views, clicks to the Splice Edit website and its GitHub repository, a browser identifier, visit timing, referral origin and device information. Google uses network information to estimate location. Reports show visitor and session counts. Advertising features and automatic form and search tracking are off. Declining stops future tracking here and removes the site’s analytics cookies. It does not erase previously collected reports. Use Change analytics choice on the privacy page to update your preference.
 
 ## Preferences and browser details
 
@@ -4922,9 +4922,9 @@ A four-piece sofa, from material studies and rendered views to an interactive 3D
 
 Category: personal project / furniture and 3D visualisation.
 
-# Splice — portable FFmpeg video editor for Windows
+# Splice Edit — portable FFmpeg video editor for Windows
 
-I built Splice to turn several moments from a long recording into one MP4. The native Windows interface puts FFmpeg’s trimming, cropping and joining tools on a visual timeline.
+I built Splice Edit to turn several moments from a long recording into one MP4. The native Windows interface puts FFmpeg’s trimming, cropping and joining tools on a visual timeline.
 
 [Official website and Windows downloads](https://splice-edit.github.io/) · [GitHub repository](https://github.com/splice-edit/splice-edit.github.io)
 
@@ -4938,4 +4938,4 @@ Drag to crop, rotate or flip the picture. Switch between free cropping and squar
 
 ## Export one MP4
 
-Combine clips with different dimensions and frame rates. For compatible footage that needs no edits, Splice can copy the original streams without re-encoding.
+Combine clips with different dimensions and frame rates. For compatible footage that needs no edits, Splice Edit can copy the original streams without re-encoding.
