@@ -4,8 +4,10 @@
     {
       "source": "3d/index.html",
       "path": "projects/my/sofa/3d/index.html",
-      "sha256": "2e968937cc5ab18a9fa43efeabb9d81e7c6e88f9cb8fd9bc2e8589550bcb8fa8",
-      "kind": "standalone-html"
+      "sha256": "55517558442ff814233184917f834789e681bda88e9c140bfc22f343a59358e7",
+      "kind": "standalone-html",
+      "sourceSha256": "2e968937cc5ab18a9fa43efeabb9d81e7c6e88f9cb8fd9bc2e8589550bcb8fa8",
+      "hostedChange": "Shared analytics script and consent styles only"
     },
     {
       "source": "sofa-front.png",

@@ -39,6 +39,10 @@ for entry in imported:
         errors.append('Invalid imported project file: '+entry['path']);continue
     if hashlib.sha256(target.read_bytes()).hexdigest()!=entry['sha256']:
         errors.append('Imported original changed: '+entry['path'])
+    if 'sourceSha256' in entry:
+        original = target.read_bytes().replace(b'<link rel="stylesheet" href="/assets/analytics.css"><script defer src="/assets/analytics.js"></script>', b'', 1)
+        if hashlib.sha256(original).hexdigest() != entry['sourceSha256']:
+            errors.append('Unexpected hosted viewer modification')
     if entry.get('kind')=='standalone-html':
         standalone.add(target)
         imported_page=Page();imported_page.feed(target.read_text(encoding='utf-8'))
@@ -48,6 +52,10 @@ for entry in imported:
                     dependency=local_target(target,attrs[attr])
                     if dependency and not dependency.exists():errors.append('Missing standalone dependency: '+str(dependency))
 pages=[p for p in ROOT.rglob('*.html') if 'assets' not in p.relative_to(ROOT).parts and p.resolve() not in standalone]
+for html in [*pages,*standalone]:
+    source=html.read_bytes()
+    if source.count(b'src="/assets/analytics.js"')!=1 or source.count(b'href="/assets/analytics.css"')!=1:
+        errors.append('Missing or duplicate analytics: '+str(html))
 refs=0;schemas=0;hashes=[];canonical=set()
 for file in pages:
     label=str(file.relative_to(ROOT));text=file.read_text(encoding='utf-8');page=Page();page.feed(text)

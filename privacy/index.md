@@ -4,7 +4,11 @@ Canonical page: https://alimohsinofficial.github.io/privacy/
 
 Author: Mohsin Ali. Content snapshot: 2026-10-15.
 
-This is a static portfolio. It has no account system, analytics script, advertising tracker, or portfolio-operated backend.
+This static portfolio uses Google Analytics 4 only if you allow analytics cookies. Your choice is stored in this browser. You can decline and still use the entire site.
+
+## Optional analytics
+
+With permission, Google receives page views, a browser identifier, visit timing, referral origin and device information. Google uses network information to estimate location. Reports show visitor and session counts. Advertising features and automatic form and search tracking are off. Declining stops future tracking here and removes the site’s analytics cookies. It does not erase previously collected reports. Use Change analytics choice on the privacy page to update your preference.
 
 ## Preferences and browser details
 
@@ -26,4 +30,4 @@ GitHub Pages serves the public files and may process requests, including IP addr
 
 Use the [contact form](https://alimohsinofficial.github.io/contact/) for privacy questions or security reports. See the [security contact record](https://alimohsinofficial.github.io/.well-known/security.txt).
 
-Updated 14 October 2026.
+Updated 21 December 2026.
