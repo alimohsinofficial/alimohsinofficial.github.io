@@ -7,7 +7,7 @@
   try { choice = localStorage.getItem(key); } catch {}
   const tag = function () { window.dataLayer.push(arguments); };
   const tactical = document.documentElement.dataset.experience === 'tactical';
-  function view() {
+  function page() {
     const canonical = document.querySelector('link[rel=canonical]');
     let path = canonical ? new URL(canonical.href).pathname : '/projects/my/sofa/3d/';
     if (tactical) {
@@ -16,9 +16,13 @@
       const valid = known.includes(route) || Object.hasOwn(window.PortfolioDocuments || {}, '/' + route + '/');
       path = '/tactical/' + (valid ? route : 'overview') + '/';
     }
+    return path;
+  }
+  function view() {
+    const path = page();
     if (previous === path) return;
     previous = path;
-    tag('event','page_view',{page_location:origin + path, page_title:tactical ? 'Tactical · ' + path.slice(10,-1) : document.title});
+    tag('event','page_view',{send_to:id, page_location:origin + path, page_title:tactical ? 'Tactical · ' + path.slice(10,-1) : document.title});
   }
   function start() {
     if (running || location.origin !== origin || choice !== 'yes') return;
@@ -26,9 +30,12 @@
     window['ga-disable-' + id] = false;
     window.dataLayer = window.dataLayer || [];
     tag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+    tag('set', {send_page_view:false, page_location:origin + page(),
+      page_referrer:/^https?:/.test(document.referrer) ? new URL(document.referrer).origin : '',
+      allow_google_signals:false, allow_ad_personalization_signals:false});
     tag('js',new Date());
     tag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,
-      page_location:origin + '/', page_referrer:/^https?:/.test(document.referrer) ? new URL(document.referrer).origin : '',
+      page_location:origin + page(), page_referrer:/^https?:/.test(document.referrer) ? new URL(document.referrer).origin : '',
       cookie_domain:'none',cookie_flags:'SameSite=Lax;Secure'});
     view();
     if (tactical) addEventListener('hashchange',view);

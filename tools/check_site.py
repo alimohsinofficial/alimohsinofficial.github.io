@@ -54,7 +54,7 @@ for entry in imported:
 pages=[p for p in ROOT.rglob('*.html') if 'assets' not in p.relative_to(ROOT).parts and p.resolve() not in standalone]
 for html in [*pages,*standalone]:
     source=html.read_bytes()
-    if source.count(b'src="/assets/analytics.js"')!=1 or source.count(b'href="/assets/analytics.css"')!=1:
+    if source.count(b'src="/assets/analytics.js')!=1 or source.count(b'href="/assets/analytics.css"')!=1:
         errors.append('Missing or duplicate analytics: '+str(html))
 refs=0;schemas=0;hashes=[];canonical=set()
 for file in pages:
